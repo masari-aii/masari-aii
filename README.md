@@ -1,6 +1,8 @@
 <div align="center">
 
-# مساري AI · Masari AI
+# Masari AI
+
+<h3 dir="rtl">مساري للذكاء الاصطناعي</h3>
 
 **تعلّم المهارة التي يطلبها السوق، وانطلق إلى وظيفتك**
 **Learn the skills the market wants, then land the job**
