@@ -4,7 +4,7 @@
 
 <h3 dir="rtl">مساري للذكاء الاصطناعي</h3>
 
-**تعلّم المهارة التي يطلبها السوق، وانطلق إلى وظيفتك**
+**تعلّم المهارة التي يطلبها السوق، وانطلق إلى وظيفتك**<br>
 **Learn the skills the market wants, then land the job**
 
 [![Website](https://img.shields.io/badge/masari--ai.com-visit-2563eb)](https://masari-ai.com)
