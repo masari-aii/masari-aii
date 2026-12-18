@@ -58,24 +58,6 @@ Masari AI is a technology company specialized in artificial intelligence and dig
 |---|---|
 | [vibe-security-hardening](https://github.com/masari-aii/vibe-security-hardening) | Scan, secure, encrypt and monitor AI-built web apps: automated scanner + CI, 27 controls, XChaCha20/AES-256 encryption, intrusion email alerts, AI/LLM security, Saudi PDPL. Works with any LLM. |
 
-<div dir="rtl">
-
-## 🎨 أدوات تصميم مجانية نعتمدها ونرشّحها
-
-مجموعة أدوات مفتوحة المصدر قوية للتصميم والفيديو والذكاء الاصطناعي البصري:
-
-**واجهات UI/UX:** [Penpot](https://github.com/penpot/penpot) · [Excalidraw](https://github.com/excalidraw/excalidraw) · [Onlook](https://github.com/onlook-dev/onlook) · [Lucide](https://github.com/lucide-icons/lucide) · [daisyUI](https://github.com/saadeghi/daisyui)
-
-**جرافيك وصور:** [Graphite](https://github.com/GraphiteEditor/Graphite) · [Krita](https://github.com/KDE/krita) · [GIMP](https://github.com/GNOME/gimp) · [darktable](https://github.com/darktable-org/darktable) · [Image Toolbox](https://github.com/T8RIN/ImageToolbox)
-
-**فيديو وموشن:** [Shotcut](https://github.com/mltframework/shotcut) · [Kdenlive](https://github.com/KDE/kdenlive) · [LosslessCut](https://github.com/mifi/lossless-cut) · [OBS Studio](https://github.com/obsproject/obs-studio) · [HyperFrames](https://github.com/heygen-com/hyperframes) · [Manim](https://github.com/3b1b/manim)
-
-**ثلاثي الأبعاد وتفاعلي:** [Blender](https://github.com/blender/blender) · [three.js](https://github.com/mrdoob/three.js) · [Godot](https://github.com/godotengine/godot)
-
-**ذكاء اصطناعي بصري:** [InvokeAI](https://github.com/invoke-ai/InvokeAI) · [Diffusers](https://github.com/huggingface/diffusers) · [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
-
-</div>
-
 <div align="center">
 
 **مساري AI | من الفكرة إلى الابتكار، ومن الابتكار إلى الواقع**
