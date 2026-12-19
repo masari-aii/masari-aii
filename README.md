@@ -20,6 +20,26 @@
 
 مساري AI منصة تقنية متخصصة في الذكاء الاصطناعي والتحول الرقمي، تعمل على تحويل الأفكار إلى مشاريع رقمية ذكية، وتطوير الأعمال ورفع الكفاءة التشغيلية للشركات والمؤسسات ورواد الأعمال.
 
+## أدوات مساري
+
+### 🇸🇦 دراسة الجدوى في مناطق المملكة الـ13
+
+أين تفتتح فرعك القادم؟ اختر المنطقة من القائمة المنسدلة، ثم أدخل المحافظة والمدينة. قارن الطلب والمنافسين والإيجار والأجور والنقل، وسجّل نقطة التعادل وصافي القيمة الحالية لكل موقع. القالب فارغ لتعبئته ببيانات مشروعك ومصادرها.
+
+**[تحميل قالب Excel](https://github.com/masari-aii/masari-universal-knowledge-skill/raw/refs/heads/main/skills/feasibility-study/saudi.xlsx)** · [دليل دراسة الجدوى](https://github.com/masari-aii/masari-universal-knowledge-skill/blob/main/skills/feasibility-study/SKILL.md) · [معاينة جدول المناطق](https://github.com/masari-aii/masari-universal-knowledge-skill/blob/main/skills/feasibility-study/saudi.md)
+
+### 📚 مساري للمعرفة 3.0
+
+ابحث في ملاحظاتك بالعربية والإنجليزية، وحدّد العميل أو المشروع لتضييق النتائج. راجع التكرار والتعارضات المحتملة، واربط الملاحظات في نسخة جديدة، ثم صدّرها إلى Word أو PDF أو افتحها في Obsidian.
+
+[دليل الاستخدام](https://github.com/masari-aii/masari-universal-knowledge-skill#readme) · [جرّب المكتبة النموذجية](https://github.com/masari-aii/masari-universal-knowledge-skill/blob/main/example-library.md)
+
+### 🛡️ حماية تطبيقات الويب
+
+افحص تطبيقك محليًا، وراجع المشكلات الأمنية في تقرير عربي أو إنجليزي، ثم قارن النتائج بعد الإصلاح.
+
+[أدوات الحماية ودليل التشغيل](https://github.com/masari-aii/vibe-security-hardening#readme)
+
 ## خدماتنا وحلولنا التقنية
 
 | الخدمة | ماذا نقدم |
@@ -52,11 +72,13 @@ Masari AI is a technology company specialized in artificial intelligence and dig
 
 **Goals:** higher productivity, lower operating costs, faster delivery, better customer experience, sustainable digital growth.
 
-## Open source
+## Masari tools
 
-| Project | What it does |
+| Tool | How to use it |
 |---|---|
-| [vibe-security-hardening](https://github.com/masari-aii/vibe-security-hardening) | Scan, secure, encrypt and monitor AI-built web apps: automated scanner + CI, 27 controls, XChaCha20/AES-256 encryption, intrusion email alerts, AI/LLM security, Saudi PDPL. Works with any LLM. |
+| [Saudi feasibility studies](https://github.com/masari-aii/masari-universal-knowledge-skill/blob/main/skills/feasibility-study/SKILL.md) | Compare locations across all 13 administrative regions using your own demand, cost and financial data. [Download Excel](https://github.com/masari-aii/masari-universal-knowledge-skill/raw/refs/heads/main/skills/feasibility-study/saudi.xlsx) · [Preview the table](https://github.com/masari-aii/masari-universal-knowledge-skill/blob/main/skills/feasibility-study/saudi.md) |
+| [Masari Knowledge 3.0](https://github.com/masari-aii/masari-universal-knowledge-skill) | Search Arabic and English notes by project or client, review possible duplicates and conflicts, and export to Word, PDF or Obsidian. [Explore sample notes](https://github.com/masari-aii/masari-universal-knowledge-skill/blob/main/example-library.md) |
+| [Vibe Security Hardening](https://github.com/masari-aii/vibe-security-hardening) | Scan web apps locally or in CI, review Arabic or English reports and compare results after fixes. |
 
 <div align="center">
 
